@@ -1,0 +1,6 @@
+delay_bucket,orders,avg_review_score,pct_1_or_2_star
+1_early_10plus_days,57232,4.322,9.0
+2_early_0_to_10_days,31421,4.242,9.7
+4_late_1_to_5_days,3584,3.461,28.0
+5_late_6_to_15_days,2771,1.818,76.0
+6_late_15plus_days,1345,1.725,78.3

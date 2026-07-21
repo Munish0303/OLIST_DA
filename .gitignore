@@ -1,0 +1,18 @@
+# Generated SQLite DB — 134 MB, exceeds GitHub's 100 MB file limit.
+# Regenerate anytime with:  python build_db.py
+olist.db
+
+# Python
+__pycache__/
+*.pyc
+.ipynb_checkpoints/
+.venv/
+venv/
+
+# Keep these committed (needed for the README to render on GitHub):
+#   charts/*.png   outputs/*.csv   outputs/REPORT.md
+#
+# Note: the source CSVs in Olist_Brazilian_Eccomerce/ total ~120 MB. They are
+# under the 100 MB per-file limit individually, so they can be committed to keep
+# the repo self-contained. If you'd rather keep the repo lean, uncomment:
+# Olist_Brazilian_Eccomerce/
